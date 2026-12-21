@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno/main/",
     "githubUrl": "https://github.com/AkunFiktif/kuno"
   },
-  "generatedAt": "2026-12-21T05:33:59Z",
-  "count": 9,
+  "generatedAt": "2026-12-21T05:44:35Z",
+  "count": 10,
   "clips": [
     {
       "id": "bsh",
@@ -66,6 +66,25 @@
       "fileCount": 215,
       "sizeMB": 178.41,
       "createdAt": "2026-12-21T05:32:12Z"
+    },
+    {
+      "id": "swan-lake-1",
+      "folder": "swan-lake-1",
+      "title": "swan-lake-1",
+      "description": "",
+      "tags": [],
+      "repo": "AkunFiktif/kuno-data-1",
+      "branch": "main",
+      "src": "swan-lake-1/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-1/main/swan-lake-1/index.m3u8",
+      "thumbnail": "swan-lake-1/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-1/main/swan-lake-1/thumb.jpg",
+      "duration": 7827.96,
+      "durationLabel": "2:10:28",
+      "segments": 783,
+      "fileCount": 786,
+      "sizeMB": 783.88,
+      "createdAt": "2026-12-21T05:41:30Z"
     },
     {
       "id": "tall-1",
