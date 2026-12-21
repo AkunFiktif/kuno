@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno/main/",
     "githubUrl": "https://github.com/AkunFiktif/kuno"
   },
-  "generatedAt": "2026-12-21T05:54:17Z",
-  "count": 11,
+  "generatedAt": "2026-12-21T05:58:35Z",
+  "count": 12,
   "clips": [
     {
       "id": "bsh",
@@ -47,6 +47,25 @@
       "fileCount": 459,
       "sizeMB": 573.2,
       "createdAt": "2026-12-21T05:27:54Z"
+    },
+    {
+      "id": "K2",
+      "folder": "K2",
+      "title": "K2",
+      "description": "",
+      "tags": [],
+      "repo": "AkunFiktif/kuno-data-1",
+      "branch": "main",
+      "src": "K2/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-1/main/K2/index.m3u8",
+      "thumbnail": "K2/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-1/main/K2/thumb.jpg",
+      "duration": 3406.77,
+      "durationLabel": "56:47",
+      "segments": 341,
+      "fileCount": 344,
+      "sizeMB": 227.89,
+      "createdAt": "2026-12-21T05:57:23Z"
     },
     {
       "id": "rikuv2",
