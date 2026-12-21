@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno/main/",
     "githubUrl": "https://github.com/AkunFiktif/kuno"
   },
-  "generatedAt": "2026-12-21T05:25:47Z",
-  "count": 5,
+  "generatedAt": "2026-12-21T05:26:19Z",
+  "count": 6,
   "clips": [
     {
       "id": "tall-1",
@@ -87,6 +87,25 @@
       "fileCount": 250,
       "sizeMB": 249.51,
       "createdAt": "2026-12-21T05:22:57Z"
+    },
+    {
+      "id": "wew",
+      "folder": "wew",
+      "title": "wew",
+      "description": "",
+      "tags": [],
+      "repo": "AkunFiktif/kuno-data-1",
+      "branch": "main",
+      "src": "wew/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-1/main/wew/index.m3u8",
+      "thumbnail": "wew/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-1/main/wew/thumb.jpg",
+      "duration": 130.93,
+      "durationLabel": "02:11",
+      "segments": 14,
+      "fileCount": 17,
+      "sizeMB": 23.14,
+      "createdAt": "2026-12-21T05:26:02Z"
     },
     {
       "id": "Yukari",
