@@ -1911,6 +1911,9 @@
         mainRepoFull = `${data.repo.owner}/${data.repo.name}`;
       }
 
+      const sortOrderRaw = String(data.sortOrder || (data.repo && data.repo.sortOrder) || "desc").toLowerCase();
+      const sortAsc = sortOrderRaw === "asc" || sortOrderRaw === "oldest";
+
       const mainClips = Array.isArray(data.clips) ? data.clips : [];
       const previewClips = await fetchOptionalPreviews();
       const existingIds = new Set(mainClips.map((c) => c.id));
@@ -1921,7 +1924,11 @@
         const aSample = a.id === "sample-clip" ? 1 : 0;
         const bSample = b.id === "sample-clip" ? 1 : 0;
         if (aSample !== bSample) return aSample - bSample;
-        return String(b.createdAt || "").localeCompare(String(a.createdAt || ""));
+        const aTime = String(a.createdAt || "");
+        const bTime = String(b.createdAt || "");
+        const cmp = sortAsc ? aTime.localeCompare(bTime) : bTime.localeCompare(aTime);
+        if (cmp !== 0) return cmp;
+        return String(a.id || "").localeCompare(String(b.id || ""));
       });
 
       allClips = merged;
