@@ -7,9 +7,28 @@
     "rawUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno/main/",
     "githubUrl": "https://github.com/AkunFiktif/kuno"
   },
-  "generatedAt": "2026-12-21T05:26:19Z",
-  "count": 6,
+  "generatedAt": "2026-12-21T05:30:11Z",
+  "count": 7,
   "clips": [
+    {
+      "id": "Joy Pai",
+      "folder": "Joy Pai",
+      "title": "Joy Pai",
+      "description": "",
+      "tags": [],
+      "repo": "AkunFiktif/kuno-data-1",
+      "branch": "main",
+      "src": "Joy Pai/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-1/main/Joy%20Pai/index.m3u8",
+      "thumbnail": "Joy Pai/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-1/main/Joy%20Pai/thumb.jpg",
+      "duration": 4556.16,
+      "durationLabel": "1:15:56",
+      "segments": 456,
+      "fileCount": 459,
+      "sizeMB": 573.2,
+      "createdAt": "2026-12-21T05:27:54Z"
+    },
     {
       "id": "tall-1",
       "folder": "tall-1",
