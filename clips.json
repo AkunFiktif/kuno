@@ -7,9 +7,28 @@
     "rawUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno/main/",
     "githubUrl": "https://github.com/AkunFiktif/kuno"
   },
-  "generatedAt": "2026-12-21T05:33:08Z",
-  "count": 8,
+  "generatedAt": "2026-12-21T05:33:59Z",
+  "count": 9,
   "clips": [
+    {
+      "id": "bsh",
+      "folder": "bsh",
+      "title": "bsh",
+      "description": "",
+      "tags": [],
+      "repo": "AkunFiktif/kuno-data-1",
+      "branch": "main",
+      "src": "bsh/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-1/main/bsh/index.m3u8",
+      "thumbnail": "bsh/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-1/main/bsh/thumb.jpg",
+      "duration": 1229.96,
+      "durationLabel": "20:30",
+      "segments": 123,
+      "fileCount": 126,
+      "sizeMB": 78.2,
+      "createdAt": "2026-12-21T05:33:28Z"
+    },
     {
       "id": "Joy Pai",
       "folder": "Joy Pai",
