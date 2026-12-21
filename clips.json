@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno/main/",
     "githubUrl": "https://github.com/AkunFiktif/kuno"
   },
-  "generatedAt": "2026-12-21T06:44:00Z",
-  "count": 17,
+  "generatedAt": "2026-12-21T06:51:29Z",
+  "count": 18,
   "clips": [
     {
       "id": "better_10musume-082614_01",
@@ -315,6 +315,25 @@
       "fileCount": 374,
       "sizeMB": 737.04,
       "createdAt": "2026-12-21T06:08:27Z"
+    },
+    {
+      "id": "xhamsterpremium.com-1m29z0-p1080",
+      "folder": "xhamsterpremium.com-1m29z0-p1080",
+      "title": "xhamsterpremium.com-1m29z0-p1080",
+      "description": "",
+      "tags": [],
+      "repo": "AkunFiktif/kuno-data-3",
+      "branch": "main",
+      "src": "xhamsterpremium.com-1m29z0-p1080/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-3/main/xhamsterpremium.com-1m29z0-p1080/index.m3u8",
+      "thumbnail": "xhamsterpremium.com-1m29z0-p1080/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-3/main/xhamsterpremium.com-1m29z0-p1080/thumb.jpg",
+      "duration": 4243.81,
+      "durationLabel": "1:10:44",
+      "segments": 531,
+      "fileCount": 534,
+      "sizeMB": 1678.18,
+      "createdAt": "2026-12-21T06:45:23Z"
     },
     {
       "id": "Yukari",
