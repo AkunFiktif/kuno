@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno/main/",
     "githubUrl": "https://github.com/AkunFiktif/kuno"
   },
-  "generatedAt": "2026-12-21T05:58:35Z",
-  "count": 12,
+  "generatedAt": "2026-12-21T06:05:51Z",
+  "count": 13,
   "clips": [
     {
       "id": "bsh",
@@ -66,6 +66,25 @@
       "fileCount": 344,
       "sizeMB": 227.89,
       "createdAt": "2026-12-21T05:57:23Z"
+    },
+    {
+      "id": "reLax",
+      "folder": "reLax",
+      "title": "reLax",
+      "description": "",
+      "tags": [],
+      "repo": "AkunFiktif/kuno-data-1",
+      "branch": "main",
+      "src": "reLax/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-1/main/reLax/index.m3u8",
+      "thumbnail": "reLax/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-1/main/reLax/thumb.jpg",
+      "duration": 5757.42,
+      "durationLabel": "1:35:57",
+      "segments": 576,
+      "fileCount": 579,
+      "sizeMB": 448.7,
+      "createdAt": "2026-12-21T06:03:48Z"
     },
     {
       "id": "rikuv2",
