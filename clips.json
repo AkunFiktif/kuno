@@ -1,0 +1,34 @@
+{
+  "repo": {
+    "owner": "AkunFiktif",
+    "name": "kuno",
+    "branch": "main",
+    "pagesUrl": "https://AkunFiktif.github.io/kuno/",
+    "rawUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno/main/",
+    "githubUrl": "https://github.com/AkunFiktif/kuno"
+  },
+  "generatedAt": "2026-12-21T05:13:47Z",
+  "count": 1,
+  "clips": [
+    {
+      "id": "tall-1",
+      "folder": "tall-1",
+      "title": "tall-1",
+      "description": "",
+      "tags": [],
+      "repo": "AkunFiktif/kuno-data-1",
+      "branch": "main",
+      "src": "tall-1/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-1/main/tall-1/index.m3u8",
+      "thumbnail": "tall-1/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-1/main/tall-1/thumb.jpg",
+      "duration": 571.94,
+      "durationLabel": "09:32",
+      "segments": 58,
+      "fileCount": 61,
+      "sizeMB": 66.42,
+      "createdAt": "2026-12-21T05:12:45Z",
+      "imdbId": "tt0044110"
+    }
+  ]
+}
