@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno/main/",
     "githubUrl": "https://github.com/AkunFiktif/kuno"
   },
-  "generatedAt": "2026-12-21T06:51:29Z",
-  "count": 18,
+  "generatedAt": "2026-12-22T00:26:14Z",
+  "count": 19,
   "clips": [
     {
       "id": "better_10musume-082614_01",
@@ -142,6 +142,25 @@
       "fileCount": 579,
       "sizeMB": 448.7,
       "createdAt": "2026-12-21T06:03:48Z"
+    },
+    {
+      "id": "rikumomo",
+      "folder": "rikumomo",
+      "title": "rikumomo",
+      "description": "",
+      "tags": [],
+      "repo": "AkunFiktif/kuno-data-3",
+      "branch": "main",
+      "src": "rikumomo/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-3/main/rikumomo/index.m3u8",
+      "thumbnail": "rikumomo/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/AkunFiktif/kuno-data-3/main/rikumomo/thumb.jpg",
+      "duration": 6405.77,
+      "durationLabel": "1:46:46",
+      "segments": 641,
+      "fileCount": 644,
+      "sizeMB": 911.2,
+      "createdAt": "2026-12-22T00:22:55Z"
     },
     {
       "id": "rikuv2",
